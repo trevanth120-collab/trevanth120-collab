@@ -183,3 +183,7 @@ const revanth = {
 
 \</div>
 \`\`\`
+
+## 🐍 Contribution Snake
+
+![GitHub Snake](https://raw.githubusercontent.com/trevanth120-collab/trevanth120-collab/output/github-snake-dark.svg)
