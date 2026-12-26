@@ -1,4 +1,4 @@
-html
+
 <div align="center">
 
 <!-- Animated Header -->
@@ -182,7 +182,6 @@ const revanth = {
 \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:00F7F7,100:7B42F6&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:00F7F7,100:7B42F6\&height=100\&section=footer)"/>
 
 \</div>
-\`\`\`
 
 ## 🐍 Contribution Snake
 
