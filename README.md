@@ -5,7 +5,7 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7F7,100:7B42F6&height=200&section=header&text=REVANTH&fontSize=80&fontColor=fff&animation=twinkling&fontAlignY=35"/>
 
 <!-- Typing Animation -->
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=00F7F7&center=true&vCenter=true&width=750&height=100&lines=Software+Developer+%F0%9F%92%BB;Java+%26+DSA+Enthusiast+%E2%98%95;Python+Developer+%F0%9F%90%8D;Exploring+AI%2FML+%F0%9F%A4%96;Full+Stack+Development+%F0%9F%9A%80;Building+Projects+%26+Learning+%F0%9F%94%A5" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=00F7F7&center=true&vCenter=true&width=750&height=100&lines=Software+Developer+%F0%9F%92%BB;Python+%26+DSA+Enthusiast+%E2%98%95;Python+Developer+%F0%9F%90%8D;Exploring+AI%2FML+%F0%9F%A4%96;Full+Stack+Development+%F0%9F%9A%80;Building+Projects+%26+Learning+%F0%9F%94%A5" alt="Typing SVG"/>
 
 <br>
 
