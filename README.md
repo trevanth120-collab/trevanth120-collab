@@ -63,6 +63,7 @@ const revanth = {
     projects: [
         "Student Management System",
         "JobConnect"
+        "visionguard ai"
     ],
 
     motto: "Learn, Build, Debug, Repeat 🚀",
@@ -170,7 +171,7 @@ const revanth = {
 
 
 <!-- Contribution Snake -->
-<h2 align="center">🐍 GitHub Contribution Activity</h2>
+<h2 align="center"> GitHub Contribution Activity</h2>
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/trevanth120-collab/trevanth120-collab/output/github-snake-dark.svg" alt="GitHub Snake" width="100%"/>
